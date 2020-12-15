@@ -4,7 +4,8 @@
 Google Play Billing provides a wide variety of fakers, that are used to generate fake data required for testing or seeding purposes. We'll cover all the available fakers in this document:
 
 ## List Of available fakers:
-- [Time](#time> )
+- [Time](#time)
+- [Price](#price)
 
 ## Time
 The `Imdhemy\GooglePlay\ValueObjects\Time` class has the following fakers:
@@ -23,4 +24,11 @@ $fakeTime = Time::fake();
 
 $now = new DateTime();
 $fakeTimeInRanges = Time::fakeBetween($now, $now->modify("+1 year"));
+```
+
+## Price
+The `Imdhemy\GooglePlay\ValueObjects\Price` class has the following faker:
+```php
+$fakePrice = Price::fake(); // random price micros and random currency code
+$anotherFakePrice = Price::fake(1000, 'USD'); // the both params are optional
 ```
