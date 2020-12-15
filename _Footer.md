@@ -8,10 +8,10 @@
 - [ ] ConsumptionState
 - [ ] IntroductoryPriceInfo
 - [x] Price
-- [ ] PriceChangeState
+- [x] PriceChangeState
 - [ ] PromotionType
 - [ ] PurchaseState
 - [ ] PurchaseType
 - [ ] SubscriptionCancelSurveyResult
-- [ ] SubscriptionPriceChange
+- [x] SubscriptionPriceChange
 - [x] Time
