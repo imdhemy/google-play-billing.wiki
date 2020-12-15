@@ -6,8 +6,8 @@ Google Play Billing provides a wide variety of fakers, that are used to generate
 ## List Of available fakers:
 - [Time](#time)
 - [Price](#price)
-- [PriceChangeState](#)
-- [SubscriptionPriceChange](#)
+- [PriceChangeState](#pricechangestate)
+- [SubscriptionPriceChange](#subscriptionpricechange)
 
 ## Time
 The `Imdhemy\GooglePlay\ValueObjects\Time` class has the following fakers:
@@ -60,5 +60,8 @@ $subscriptionPriceChange = SubscriptionPriceChange::fake();
 
 $price = Price::fake(1000);
 $priceChange = SubscriptionPriceChange::fakeWithPrice($price);
+
+$state = PriceChangeState::fakeAccepted();
+$acceptedSubscriptionPriceChange = SubscriptionPriceChange::fakeWithPriceChangeState($state);
 
 ```
