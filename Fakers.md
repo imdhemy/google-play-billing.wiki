@@ -6,6 +6,8 @@ Google Play Billing provides a wide variety of fakers, that are used to generate
 ## List Of available fakers:
 - [Time](#time)
 - [Price](#price)
+- [PriceChangeState](#)
+- [SubscriptionPriceChange](#)
 
 ## Time
 The `Imdhemy\GooglePlay\ValueObjects\Time` class has the following fakers:
@@ -31,4 +33,32 @@ The `Imdhemy\GooglePlay\ValueObjects\Price` class has the following faker:
 ```php
 $fakePrice = Price::fake(); // random price micros and random currency code
 $anotherFakePrice = Price::fake(1000, 'USD'); // the both params are optional
+```
+
+## PriceChangeState
+The `Imdhemy\GooglePlay\ValueObjects\PriceChangeState` class has the following fakers:
+| method | Description |
+| --- | --- |
+| fake | Generates a fake PriceChangeState object |
+| fakeOutstanding | Generates a fake PriceChangeState object with [Outstanding value](https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptions#SubscriptionPriceChange) |
+| fakeAccepted | Generates a fake PriceChangeState object with [Accepted value](https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptions#SubscriptionPriceCha) |
+```php
+$priceChangeState = PriceChangeState::fake();
+$outstandingOne = PriceChangeState::fakeOutstanding();
+$acceptedOne = PriceChangeState::fakeAccepted();
+```
+
+## SubscriptionPriceChange
+The class `Imdhemy\GooglePlay\ValueObjects\SubscriptionPriceChange` class has the following fakers:
+| method | Description |
+| --- | --- |
+| fake | Generates a fake SubscriptionPriceChange object |
+| fakeWithPrice | Generate a fake SubscriptionPriceChange with the submitted Price |
+| fakeWithPriceChangeState | Generates a fake SubscriptionPriceChange with the submitted PriceChangeState |
+```php
+$subscriptionPriceChange = SubscriptionPriceChange::fake();
+
+$price = Price::fake(1000);
+$priceChange = SubscriptionPriceChange::fakeWithPrice($price);
+
 ```
