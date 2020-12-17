@@ -9,6 +9,7 @@ Google Play Billing provides a wide variety of fakers, that are used to generate
 - [PriceChangeState](#pricechangestate)
 - [SubscriptionPriceChange](#subscriptionpricechange)
 - [AcknowledgementState](#acknowledgementstate)
+- [CancelReason](#cancelreason)
 
 ## Time
 The `Imdhemy\GooglePlay\ValueObjects\Time` class has the following fakers:
@@ -77,3 +78,13 @@ The class `Imdhemy\GooglePlay\ValueObjects\AcknowledgementState` has the followi
 ```php
 $acknowledgementState = AcknowledgementState::fake();
 ```
+
+## CancelReason
+The class `Imdhemy\GooglePlay\ValueObjects\CancelReason` has the following fakers:
+| method | Description |
+| --- | --- |
+| fake | Generates a fake CancelReason object |
+| fakeCanceledByUser | Generates a fake canceled by user CancelReason object |
+| fakeCanceledBySystem | Generates a fake canceled by system CancelReascon object |
+| fakeReplacedByNewSubscription | Generates a fake replaced by new subscription CancelReason object |
+| fakeCanceledByDeveloper | Generates a fake canceled by developer CancelReason object |
