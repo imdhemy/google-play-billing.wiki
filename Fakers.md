@@ -8,6 +8,7 @@ Google Play Billing provides a wide variety of fakers, that are used to generate
 - [Price](#price)
 - [PriceChangeState](#pricechangestate)
 - [SubscriptionPriceChange](#subscriptionpricechange)
+- [AcknowledgementState](#acknowledgementstate)
 
 ## Time
 The `Imdhemy\GooglePlay\ValueObjects\Time` class has the following fakers:
@@ -63,5 +64,16 @@ $priceChange = SubscriptionPriceChange::fakeWithPrice($price);
 
 $state = PriceChangeState::fakeAccepted();
 $acceptedSubscriptionPriceChange = SubscriptionPriceChange::fakeWithPriceChangeState($state);
+```
 
+## AcknowledgementState
+The class `Imdhemy\GooglePlay\ValueObjects\AcknowledgementState` has the following fakers:
+| method | Description |
+| --- | --- |
+| fake | Generates a fake AcknowledgementState object. |
+| fakeIsAcknowledged | Generate a fake acknowledged fakeIsAcknowledged object.
+| fakeNotAcknowledged | Generates a fake not-acknowledged fakeIsAcknowledged object.|
+
+```php
+$acknowledgementState = AcknowledgementState::fake();
 ```
