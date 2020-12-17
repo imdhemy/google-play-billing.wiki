@@ -1,7 +1,7 @@
 # TO-DO
 ## Fakers
 
-- [ ] AcknowledgementState
+- [x] AcknowledgementState
 - [ ] Cancellation
 - [ ] CancelReason
 - [ ] CancelSurveyReason
