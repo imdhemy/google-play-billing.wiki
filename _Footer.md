@@ -6,7 +6,7 @@
 - [x] CancelReason
 - [x] CancelSurveyReason
 - [x] ConsumptionState
-- [ ] IntroductoryPriceInfo
+- [x] IntroductoryPriceInfo
 - [x] Price
 - [x] PriceChangeState
 - [ ] PromotionType
