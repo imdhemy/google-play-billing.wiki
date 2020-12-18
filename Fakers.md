@@ -11,6 +11,8 @@ Google Play Billing provides a wide variety of fakers, that are used to generate
 - [AcknowledgementState](#acknowledgementstate)
 - [CancelReason](#cancelreason)
 - [CancelSurveyReason](#cancelsurveyreason)
+- [ConsumptionState](#consumptionstate)
+- [IntroductoryPriceInfo](#introductorypriceinfo)
 
 ## Time
 The `Imdhemy\GooglePlay\ValueObjects\Time` class has the following fakers:
@@ -109,4 +111,8 @@ The class `Imdhemy\GooglePlay\ValueObjects\ConsumptionState` has the following f
 | fakeConsumed | Generates a fake (consumed) ConsumptionState object |
 | fakeNotConsumed | Generates a fake (not consumed) ConsumptionState object |
 
-
+## IntroductoryPriceInfo
+The class `Imdhemy\GooglePlay\ValueObjects\IntroductoryPriceInfo` has the following fakers:
+| method | Description |
+| --- | --- |
+| fake | Generates a fake IntroductoryPriceInfo object |
