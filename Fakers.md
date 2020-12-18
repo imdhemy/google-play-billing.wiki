@@ -88,3 +88,14 @@ The class `Imdhemy\GooglePlay\ValueObjects\CancelReason` has the following faker
 | fakeCanceledBySystem | Generates a fake canceled by system CancelReascon object |
 | fakeReplacedByNewSubscription | Generates a fake replaced by new subscription CancelReason object |
 | fakeCanceledByDeveloper | Generates a fake canceled by developer CancelReason object |
+
+## CancelSurveyReason
+The class `Imdhemy\GooglePlay\ValueObjects\CancelSurveyReason` has the following fakers:
+| method | Description |
+| --- | --- |
+| fake | Generates a fake CancelSurveyReason object |
+| fakeOther | Generate a fake (Other) CancelSurveyReason object |
+| fakeDoNotUseEnough | Generate a fake (do not use enough) CancelSurveyReason object |
+| fakeTechnical | Generate a fake (technical) CancelSurveyReason object |
+| fakeCost | Generate a fake (cost) CancelSurveyReason object |
+| fakeFoundBetterApp | Generate a fake (found better app) CancelSurveyReason object |
