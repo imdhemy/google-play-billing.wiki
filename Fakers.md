@@ -100,3 +100,13 @@ The class `Imdhemy\GooglePlay\ValueObjects\CancelSurveyReason` has the following
 | fakeTechnical | Generate a fake (technical) CancelSurveyReason object |
 | fakeCost | Generate a fake (cost) CancelSurveyReason object |
 | fakeFoundBetterApp | Generate a fake (found better app) CancelSurveyReason object |
+
+## ConsumptionState
+The class `Imdhemy\GooglePlay\ValueObjects\ConsumptionState` has the following fakers:
+| method | Description |
+| --- | --- |
+| fake | Generates a fake ConsumptionState object |
+| fakeConsumed | Generates a fake (consumed) ConsumptionState object |
+| fakeNotConsumed | Generates a fake (not consumed) ConsumptionState object |
+
+
