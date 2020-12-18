@@ -4,7 +4,7 @@
 - [x] AcknowledgementState
 - [ ] Cancellation
 - [x] CancelReason
-- [ ] CancelSurveyReason
+- [x] CancelSurveyReason
 - [ ] ConsumptionState
 - [ ] IntroductoryPriceInfo
 - [x] Price
