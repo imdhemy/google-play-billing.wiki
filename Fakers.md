@@ -10,6 +10,7 @@ Google Play Billing provides a wide variety of fakers, that are used to generate
 - [SubscriptionPriceChange](#subscriptionpricechange)
 - [AcknowledgementState](#acknowledgementstate)
 - [CancelReason](#cancelreason)
+- [CancelSurveyReason](#cancelsurveyreason)
 
 ## Time
 The `Imdhemy\GooglePlay\ValueObjects\Time` class has the following fakers:
