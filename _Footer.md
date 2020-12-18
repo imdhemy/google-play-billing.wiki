@@ -5,7 +5,7 @@
 - [ ] Cancellation
 - [x] CancelReason
 - [x] CancelSurveyReason
-- [ ] ConsumptionState
+- [x] ConsumptionState
 - [ ] IntroductoryPriceInfo
 - [x] Price
 - [x] PriceChangeState
