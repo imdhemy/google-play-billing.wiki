@@ -9,7 +9,7 @@
 - [x] IntroductoryPriceInfo
 - [x] Price
 - [x] PriceChangeState
-- [ ] PromotionType
+- [x] PromotionType
 - [ ] PurchaseState
 - [x] PurchaseType
 - [x] SubscriptionCancelSurveyResult
