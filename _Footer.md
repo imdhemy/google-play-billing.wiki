@@ -11,7 +11,7 @@
 - [x] PriceChangeState
 - [ ] PromotionType
 - [ ] PurchaseState
-- [ ] PurchaseType
-- [ ] SubscriptionCancelSurveyResult
+- [x] PurchaseType
+- [x] SubscriptionCancelSurveyResult
 - [x] SubscriptionPriceChange
 - [x] Time
