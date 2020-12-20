@@ -14,11 +14,12 @@ Google Play Billing provides a wide variety of fakers, that are used to generate
 - [ConsumptionState](#consumptionstate)
 - [IntroductoryPriceInfo](#introductorypriceinfo)
 - [SubscriptionCancelSurveyResult](#subscriptioncancelsurveyresult)
+- [PurchaseType](#purchasetype)
 
 ## Time
 The `Imdhemy\GooglePlay\ValueObjects\Time` class has the following fakers:
 
-| method | Description |
+| Method | Description |
 | --- | --- | 
 | fake | Generates a fake Time object |
 | fakeBetween | Generates a fake Time object between the submitted DateTime objects |
@@ -56,7 +57,7 @@ $acceptedOne = PriceChangeState::fakeAccepted();
 
 ## SubscriptionPriceChange
 The class `Imdhemy\GooglePlay\ValueObjects\SubscriptionPriceChange` class has the following fakers:
-| method | Description |
+| Method | Description |
 | --- | --- |
 | fake | Generates a fake SubscriptionPriceChange object |
 | fakeWithPrice | Generate a fake SubscriptionPriceChange with the submitted Price |
@@ -73,7 +74,7 @@ $acceptedSubscriptionPriceChange = SubscriptionPriceChange::fakeWithPriceChangeS
 
 ## AcknowledgementState
 The class `Imdhemy\GooglePlay\ValueObjects\AcknowledgementState` has the following fakers:
-| method | Description |
+| Method | Description |
 | --- | --- |
 | fake | Generates a fake AcknowledgementState object. |
 | fakeIsAcknowledged | Generate a fake acknowledged fakeIsAcknowledged object.
@@ -85,7 +86,7 @@ $acknowledgementState = AcknowledgementState::fake();
 
 ## CancelReason
 The class `Imdhemy\GooglePlay\ValueObjects\CancelReason` has the following fakers:
-| method | Description |
+| Method | Description |
 | --- | --- |
 | fake | Generates a fake CancelReason object |
 | fakeCanceledByUser | Generates a fake canceled by user CancelReason object |
@@ -95,7 +96,7 @@ The class `Imdhemy\GooglePlay\ValueObjects\CancelReason` has the following faker
 
 ## CancelSurveyReason
 The class `Imdhemy\GooglePlay\ValueObjects\CancelSurveyReason` has the following fakers:
-| method | Description |
+| Method | Description |
 | --- | --- |
 | fake | Generates a fake CancelSurveyReason object |
 | fakeOther | Generate a fake (Other) CancelSurveyReason object |
@@ -106,7 +107,7 @@ The class `Imdhemy\GooglePlay\ValueObjects\CancelSurveyReason` has the following
 
 ## ConsumptionState
 The class `Imdhemy\GooglePlay\ValueObjects\ConsumptionState` has the following fakers:
-| method | Description |
+| Method | Description |
 | --- | --- |
 | fake | Generates a fake ConsumptionState object |
 | fakeConsumed | Generates a fake (consumed) ConsumptionState object |
@@ -114,13 +115,13 @@ The class `Imdhemy\GooglePlay\ValueObjects\ConsumptionState` has the following f
 
 ## IntroductoryPriceInfo
 The class `Imdhemy\GooglePlay\ValueObjects\IntroductoryPriceInfo` has the following fakers:
-| method | Description |
+| Method | Description |
 | --- | --- |
 | fake | Generates a fake IntroductoryPriceInfo object |
 
 ## SubscriptionCancelSurveyResult
 The class `Imdhemy\GooglePlay\ValueObjects\SubscriptionCancelSurveyResult` has the following fakers:
-| method | Description |
+| Method | Description |
 | --- | --- |
 | fake | Generates a fake SubscriptionCancelSurveyResult object |
 
@@ -130,3 +131,11 @@ $surveryResult = SubscriptionCancelSurveyResult::fake();
 $reason = CancelSurveyReason::fake();
 $surveyResult = SubscriptionCancelSurveyResult::fake($reason, 'User input can be optionally submitted here!');
 ```
+## PurchaseType
+The `Imdhemy\GooglePlay\ValueObjects\PurchaseType` class has the following fakers:
+| Method | Description |
+| --- | --- |
+| fake | Generates a fake PurchaseType object |
+| fakeTest | Generates a fake (test) PurchaseType object |
+| fakePromo | Generates a fake (promo) PurchaseType object |
+| fakeRewarded | Generates a fake (rewarded) PurchaseType object
