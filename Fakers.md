@@ -16,6 +16,7 @@ Google Play Billing provides a wide variety of fakers, that are used to generate
 - [SubscriptionCancelSurveyResult](#subscriptioncancelsurveyresult)
 - [PurchaseType](#purchasetype)
 - [Cancellation](#cancellation)
+- [PromotionType](#promotiontype)
 
 ## Time
 The `Imdhemy\GooglePlay\ValueObjects\Time` class has the following fakers:
@@ -143,6 +144,13 @@ The `Imdhemy\GooglePlay\ValueObjects\PurchaseType` class has the following faker
 
 ## Cancellation
 The `Imdhemy\GooglePlay\ValueObjects\Cancellation` class has the following fakers:
-| method | Description |
+| Method | Description |
 | --- | --- |
 | fake | Generates a fake Cancellation object |
+
+## PromotionType
+The `Imdhemy\GooglePlay\ValueObjects\PromotionType` class has the following fakers:
+| Method | Description |
+| --- | --- |
+| fake | Generates a fake PromotionType object |
+
