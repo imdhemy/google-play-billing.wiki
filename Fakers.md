@@ -17,6 +17,7 @@ Google Play Billing provides a wide variety of fakers, that are used to generate
 - [PurchaseType](#purchasetype)
 - [Cancellation](#cancellation)
 - [PromotionType](#promotiontype)
+- [PurchaseState](#purchasestate)
 
 ## Time
 The `Imdhemy\GooglePlay\ValueObjects\Time` class has the following fakers:
@@ -154,3 +155,11 @@ The `Imdhemy\GooglePlay\ValueObjects\PromotionType` class has the following fake
 | --- | --- |
 | fake | Generates a fake PromotionType object |
 
+## PurchaseState
+The `Imdhemy\GooglePlay\ValueObjects\PurchaseState` class has the following fakers:
+| Method | Description |
+| --- | --- |
+| fake | Generates a fake PurchaseState object |
+| fakePurchased | Generates a fake (purchased) PurchaseState object |
+| fakeCanceled | Generates a fake (canceled) PurchaseState object |
+| fakePending | Generates a fake (pending) PurchaseState object |
