@@ -2,7 +2,7 @@
 ## Fakers
 
 - [x] AcknowledgementState
-- [ ] Cancellation
+- [x] Cancellation
 - [x] CancelReason
 - [x] CancelSurveyReason
 - [x] ConsumptionState
