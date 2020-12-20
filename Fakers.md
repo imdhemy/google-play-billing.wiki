@@ -13,6 +13,7 @@ Google Play Billing provides a wide variety of fakers, that are used to generate
 - [CancelSurveyReason](#cancelsurveyreason)
 - [ConsumptionState](#consumptionstate)
 - [IntroductoryPriceInfo](#introductorypriceinfo)
+- [SubscriptionCancelSurveyResult](#subscriptioncancelsurveyresult)
 
 ## Time
 The `Imdhemy\GooglePlay\ValueObjects\Time` class has the following fakers:
@@ -116,3 +117,16 @@ The class `Imdhemy\GooglePlay\ValueObjects\IntroductoryPriceInfo` has the follow
 | method | Description |
 | --- | --- |
 | fake | Generates a fake IntroductoryPriceInfo object |
+
+## SubscriptionCancelSurveyResult
+The class `Imdhemy\GooglePlay\ValueObjects\SubscriptionCancelSurveyResult` has the following fakers:
+| method | Description |
+| --- | --- |
+| fake | Generates a fake SubscriptionCancelSurveyResult object |
+
+```php
+$surveryResult = SubscriptionCancelSurveyResult::fake();
+// You can define a fake cancel survey reason
+$reason = CancelSurveyReason::fake();
+$surveyResult = SubscriptionCancelSurveyResult::fake($reason, 'User input can be optionally submitted here!');
+```
