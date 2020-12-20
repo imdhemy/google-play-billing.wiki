@@ -1,6 +1,6 @@
 # TO-DO
 ## Fakers
-
+### Value Objects
 - [x] AcknowledgementState
 - [x] Cancellation
 - [x] CancelReason
@@ -15,3 +15,9 @@
 - [x] SubscriptionCancelSurveyResult
 - [x] SubscriptionPriceChange
 - [x] Time
+
+### Subscriptions
+- [ ] SubscriptionPurchase
+
+### Products
+- [ ] ProductPurchase
